@@ -1,6 +1,6 @@
 # gibberish_or_not
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 # Main API
 Runs Lemmeknow and other checkers to detect if text is gibberish or not
